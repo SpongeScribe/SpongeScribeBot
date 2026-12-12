@@ -49,7 +49,7 @@
   "dependencies": {
     "esm": "^3.2.25",
     "hashish": "0.0.4",
-    "mongodb": "^3.5.9",
+    "mongodb": "^7.9.0",
     "move-file": "^2.0.0",
     "seq": "^0.3.5",
     "text2png": "^2.3.0",
